@@ -12,7 +12,7 @@ PKG_VERSION:=2025.05.01
 PKG_HASH:=10a4b1e69470db150915cb063525436494b8ae4eebb8b50ea6ad894082d7abb0
 PKG_SOURCE_URL:=https://github.com/qosmio/qca-sdk-nss-fw/releases/download/v$(PKG_VERSION)
 PKG_SOURCE:=$(PKG_NAME)-$(PKG_VERSION).tar.zst
-PKG_RELEASE:=1
+PKG_RELEASE:=2
 
 PKG_LICENSE_FILES:=LICENSE.md
 
@@ -138,10 +138,12 @@ define Package/nss-firmware-common/install
 	$(INSTALL_DATA) \
 		$(PKG_BUILD_DIR)/$(IPQ_PLATFORM)/retail_router0.bin \
 		$(1)/lib/firmware/qca-nss0-retail.bin
+	$(LN) qca-nss0-retail.bin $(1)/lib/firmware/qca-nss0.bin
 ifeq ($(NSS_SOC),HK)
 	$(INSTALL_DATA) \
 		$(PKG_BUILD_DIR)/$(IPQ_PLATFORM)/retail_router1.bin \
 		$(1)/lib/firmware/qca-nss1-retail.bin
+	$(LN) qca-nss1-retail.bin $(1)/lib/firmware/qca-nss1.bin
 endif
 endef
 
