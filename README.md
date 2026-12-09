@@ -1,6 +1,6 @@
 # nss-packages (`NSS-12.5-K6.x`)
 
-Qualcomm **NSS 12.5** networking packages feed for OpenWrt `25.12` (Linux 6.12 LTS), forked from **[qosmio/nss-packages](https://github.com/qosmio/nss-packages)** and maintained as the companion NSS feed for **[aywl1207/openwrt-ipq807x-qnap-301w](https://github.com/aywl1207/openwrt-ipq807x-qnap-301w)** (QNAP QHora-301W).
+Qualcomm **NSS 12.5** networking packages feed for OpenWrt `25.12` (Linux 6.12 LTS), forked from **[qosmio/nss-packages](https://github.com/qosmio/nss-packages)** and maintained as the companion NSS feed for **[alan-yen/openwrt-ipq807x-qnap-301w](https://github.com/alan-yen/openwrt-ipq807x-qnap-301w)** (QNAP QHora-301W).
 
 ## Supported SoCs
 
@@ -8,7 +8,7 @@ Qualcomm **NSS 12.5** networking packages feed for OpenWrt `25.12` (Linux 6.12 L
 - **IPQ60xx** (untested)
 - **IPQ50xx** (untested)
 
-> **Note**: This repository is the OpenWrt package feed only. It requires the corresponding NSS kernel patches and `qca-nss-dp` / `qca-ssdk` integration from the main OpenWrt tree (`aywl1207/openwrt-ipq807x-qnap-301w` or `qosmio/openwrt-ipq`).
+> **Note**: This repository is the OpenWrt package feed only. It requires the corresponding NSS kernel patches and `qca-nss-dp` / `qca-ssdk` integration from the main OpenWrt tree (`alan-yen/openwrt-ipq807x-qnap-301w` or `qosmio/openwrt-ipq`).
 
 ## Maintained Fixes on Top of `qosmio/nss-packages`
 
@@ -22,7 +22,7 @@ Qualcomm **NSS 12.5** networking packages feed for OpenWrt `25.12` (Linux 6.12 L
 ## Usage in `feeds.conf.default`
 
 ```text
-src-git nss_packages https://github.com/aywl1207/nss-packages.git;NSS-12.5-K6.x
+src-git nss_packages https://github.com/alan-yen/nss-packages.git;NSS-12.5-K6.x
 ```
 
 ## License
